@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_11d43d02948f336b727ab3b8246b7002 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_11d43d02948f336b727ab3b8246b7002" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_11d43d02948f336b727ab3b8246b7002 = L.map(
+                "map_11d43d02948f336b727ab3b8246b7002",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_11b91b8a31344d46b4c6e0e79454d004 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_11b91b8a31344d46b4c6e0e79454d004.addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+            tile_layer_11b91b8a31344d46b4c6e0e79454d004.addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+            var circle_7a3406a79730c90c7a55dfa7c8122194 = L.circle(
+                [-34.0, -58.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 165807.51451100834, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_986bee414aca2645ec0d114cd13ff17e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_029ff12560876c4e7b11953f29653f13 = $(`<div id="html_029ff12560876c4e7b11953f29653f13" style="width: 100.0%; height: 100.0%;">Buenos Aires (10.0)</div>`)[0];
+                popup_986bee414aca2645ec0d114cd13ff17e.setContent(html_029ff12560876c4e7b11953f29653f13);
+            
+        
+
+        circle_7a3406a79730c90c7a55dfa7c8122194.bindPopup(popup_986bee414aca2645ec0d114cd13ff17e)
+        ;
+
+        
+    
+    
+            var circle_c86dbc22d94ff261be4439ad0a751d30 = L.circle(
+                [49.0, 2.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 157454.16695772175, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_e6ab852ab8ea210b88d192813255ad7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f6b77469d256e93f81dd12dbe0193fc = $(`<div id="html_9f6b77469d256e93f81dd12dbe0193fc" style="width: 100.0%; height: 100.0%;">Paris (12.0)</div>`)[0];
+                popup_e6ab852ab8ea210b88d192813255ad7e.setContent(html_9f6b77469d256e93f81dd12dbe0193fc);
+            
+        
+
+        circle_c86dbc22d94ff261be4439ad0a751d30.bindPopup(popup_e6ab852ab8ea210b88d192813255ad7e)
+        ;
+
+        
+    
+    
+            var circle_77293349def9796ab73703b2c53fc5f9 = L.circle(
+                [-38.0, 145.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 630408.6028853776, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_c2b094ee89e76d90383a4523acf9d708 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b37a67089ae1b8a99320797a8aafe1a = $(`<div id="html_3b37a67089ae1b8a99320797a8aafe1a" style="width: 100.0%; height: 100.0%;">melbourne (40.0)</div>`)[0];
+                popup_c2b094ee89e76d90383a4523acf9d708.setContent(html_3b37a67089ae1b8a99320797a8aafe1a);
+            
+        
+
+        circle_77293349def9796ab73703b2c53fc5f9.bindPopup(popup_c2b094ee89e76d90383a4523acf9d708)
+        ;
+
+        
+    
+    
+            var circle_f42c7373d9c7c30ab1b74981a61c5631 = L.circle(
+                [59.93, 30.32],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 701480.7466934847, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_58fcc66b1352ee4c469d2e259f2d11cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_073c63d34cd3f6087a714bf32f0d7202 = $(`<div id="html_073c63d34cd3f6087a714bf32f0d7202" style="width: 100.0%; height: 100.0%;">St Petersbourg (70.0)</div>`)[0];
+                popup_58fcc66b1352ee4c469d2e259f2d11cd.setContent(html_073c63d34cd3f6087a714bf32f0d7202);
+            
+        
+
+        circle_f42c7373d9c7c30ab1b74981a61c5631.bindPopup(popup_58fcc66b1352ee4c469d2e259f2d11cd)
+        ;
+
+        
+    
+    
+            var circle_85ada2e79625b6647ee4a79023ecd9e6 = L.circle(
+                [5.33, -4.03],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 458011.0504215178, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_f74200a74ab1ed62f365f1f287d9a84f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b83a9ee9ea928773131c63da16c02485 = $(`<div id="html_b83a9ee9ea928773131c63da16c02485" style="width: 100.0%; height: 100.0%;">Abidjan (23.0)</div>`)[0];
+                popup_f74200a74ab1ed62f365f1f287d9a84f.setContent(html_b83a9ee9ea928773131c63da16c02485);
+            
+        
+
+        circle_85ada2e79625b6647ee4a79023ecd9e6.bindPopup(popup_f74200a74ab1ed62f365f1f287d9a84f)
+        ;
+
+        
+    
+    
+            var circle_dd3696243a812d32bffbc0969b9532a8 = L.circle(
+                [45.52, -73.57],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 602567.815196503, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_600b452233fbf75894932a5ff421b94e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8feca53c8ceb7ce64ee08fa8cce1af9e = $(`<div id="html_8feca53c8ceb7ce64ee08fa8cce1af9e" style="width: 100.0%; height: 100.0%;">Montreal (43.0)</div>`)[0];
+                popup_600b452233fbf75894932a5ff421b94e.setContent(html_8feca53c8ceb7ce64ee08fa8cce1af9e);
+            
+        
+
+        circle_dd3696243a812d32bffbc0969b9532a8.bindPopup(popup_600b452233fbf75894932a5ff421b94e)
+        ;
+
+        
+    
+    
+            var circle_9b121e2374cb80d7939cfd401aee3ae3 = L.circle(
+                [-1.29, 36.82],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1999493.1075648419, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_9ba5605d1dafc5cda0c321610ffc7386 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b85deaed590be329a86205de50a683a6 = $(`<div id="html_b85deaed590be329a86205de50a683a6" style="width: 100.0%; height: 100.0%;">Nairobi (100.0)</div>`)[0];
+                popup_9ba5605d1dafc5cda0c321610ffc7386.setContent(html_b85deaed590be329a86205de50a683a6);
+            
+        
+
+        circle_9b121e2374cb80d7939cfd401aee3ae3.bindPopup(popup_9ba5605d1dafc5cda0c321610ffc7386)
+        ;
+
+        
+    
+    
+            var circle_5c37cbec55b9f042aa7dc399acbe4a59 = L.circle(
+                [-12.97, -38.5],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 838059.4351682664, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_c91bb8f988506967959bfa2a08a20278 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c553110beb0c722bcc360b5b595c9b8 = $(`<div id="html_6c553110beb0c722bcc360b5b595c9b8" style="width: 100.0%; height: 100.0%;">Salvador (43.0)</div>`)[0];
+                popup_c91bb8f988506967959bfa2a08a20278.setContent(html_6c553110beb0c722bcc360b5b595c9b8);
+            
+        
+
+        circle_5c37cbec55b9f042aa7dc399acbe4a59.bindPopup(popup_c91bb8f988506967959bfa2a08a20278)
+        ;
+
+        
+    
+    
+            tile_layer_11b91b8a31344d46b4c6e0e79454d004.addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+            var circle_b39353952351a5a0884248a2fdc21055 = L.circle(
+                [-34.0, -58.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 165807.51451100834, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_af703e98d691608763fe466a5c71a7c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41872c40732a0c1ed7e7fc7f47b04d45 = $(`<div id="html_41872c40732a0c1ed7e7fc7f47b04d45" style="width: 100.0%; height: 100.0%;">Buenos Aires (10.0)</div>`)[0];
+                popup_af703e98d691608763fe466a5c71a7c4.setContent(html_41872c40732a0c1ed7e7fc7f47b04d45);
+            
+        
+
+        circle_b39353952351a5a0884248a2fdc21055.bindPopup(popup_af703e98d691608763fe466a5c71a7c4)
+        ;
+
+        
+    
+    
+            var circle_785b5c0a671905a4e0a9baaacdfa1ea4 = L.circle(
+                [49.0, 2.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 157454.16695772175, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_e06009803aa32addb8f53ec0652f05d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50acb016fe556ce2bc028e3c2df66c55 = $(`<div id="html_50acb016fe556ce2bc028e3c2df66c55" style="width: 100.0%; height: 100.0%;">Paris (12.0)</div>`)[0];
+                popup_e06009803aa32addb8f53ec0652f05d0.setContent(html_50acb016fe556ce2bc028e3c2df66c55);
+            
+        
+
+        circle_785b5c0a671905a4e0a9baaacdfa1ea4.bindPopup(popup_e06009803aa32addb8f53ec0652f05d0)
+        ;
+
+        
+    
+    
+            var circle_88a080d0315d5d31e6880f9932fe9df7 = L.circle(
+                [-38.0, 145.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 630408.6028853776, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_b9599b4e2560e65f66d66c198d747da0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aabf5bc408c7edee5aa5860492b5c32a = $(`<div id="html_aabf5bc408c7edee5aa5860492b5c32a" style="width: 100.0%; height: 100.0%;">melbourne (40.0)</div>`)[0];
+                popup_b9599b4e2560e65f66d66c198d747da0.setContent(html_aabf5bc408c7edee5aa5860492b5c32a);
+            
+        
+
+        circle_88a080d0315d5d31e6880f9932fe9df7.bindPopup(popup_b9599b4e2560e65f66d66c198d747da0)
+        ;
+
+        
+    
+    
+            var circle_49f40b82bacc15c1f3dd396da46f0707 = L.circle(
+                [59.93, 30.32],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 701480.7466934847, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_d0f47cccbcb45db87756233f470d4e8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfe2d3e3ef05a7d537e1b3d147aa8f5e = $(`<div id="html_dfe2d3e3ef05a7d537e1b3d147aa8f5e" style="width: 100.0%; height: 100.0%;">St Petersbourg (70.0)</div>`)[0];
+                popup_d0f47cccbcb45db87756233f470d4e8f.setContent(html_dfe2d3e3ef05a7d537e1b3d147aa8f5e);
+            
+        
+
+        circle_49f40b82bacc15c1f3dd396da46f0707.bindPopup(popup_d0f47cccbcb45db87756233f470d4e8f)
+        ;
+
+        
+    
+    
+            var circle_08158fe34942ee1930062835596e4a8d = L.circle(
+                [5.33, -4.03],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 458011.0504215178, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_07fd582ea90db7f6ebc603d78faab095 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2443c2a6ab3517650a174369a589ce3a = $(`<div id="html_2443c2a6ab3517650a174369a589ce3a" style="width: 100.0%; height: 100.0%;">Abidjan (23.0)</div>`)[0];
+                popup_07fd582ea90db7f6ebc603d78faab095.setContent(html_2443c2a6ab3517650a174369a589ce3a);
+            
+        
+
+        circle_08158fe34942ee1930062835596e4a8d.bindPopup(popup_07fd582ea90db7f6ebc603d78faab095)
+        ;
+
+        
+    
+    
+            var circle_9dca1b55f2290fd6612fda958c7e0cd5 = L.circle(
+                [45.52, -73.57],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 602567.815196503, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_75cb5ad5bea14dbbd86922a0a78f1151 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_765a88a1646f6b990d5f96fbb27d9e7b = $(`<div id="html_765a88a1646f6b990d5f96fbb27d9e7b" style="width: 100.0%; height: 100.0%;">Montreal (43.0)</div>`)[0];
+                popup_75cb5ad5bea14dbbd86922a0a78f1151.setContent(html_765a88a1646f6b990d5f96fbb27d9e7b);
+            
+        
+
+        circle_9dca1b55f2290fd6612fda958c7e0cd5.bindPopup(popup_75cb5ad5bea14dbbd86922a0a78f1151)
+        ;
+
+        
+    
+    
+            var circle_e2e1123e74eceb363ba21424ff416260 = L.circle(
+                [-1.29, 36.82],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1999493.1075648419, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_52d051baf74df4eb6fe4c405311927db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c60c9e10a940f19d079844701fe2bb51 = $(`<div id="html_c60c9e10a940f19d079844701fe2bb51" style="width: 100.0%; height: 100.0%;">Nairobi (100.0)</div>`)[0];
+                popup_52d051baf74df4eb6fe4c405311927db.setContent(html_c60c9e10a940f19d079844701fe2bb51);
+            
+        
+
+        circle_e2e1123e74eceb363ba21424ff416260.bindPopup(popup_52d051baf74df4eb6fe4c405311927db)
+        ;
+
+        
+    
+    
+            var circle_12d19d782435ad7a004e1e8e2cbbfde2 = L.circle(
+                [-12.97, -38.5],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 838059.4351682664, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_fd917aad96143f867ec4aad04443f7a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e130390bd4c5f918624cf5c0d4e48372 = $(`<div id="html_e130390bd4c5f918624cf5c0d4e48372" style="width: 100.0%; height: 100.0%;">Salvador (43.0)</div>`)[0];
+                popup_fd917aad96143f867ec4aad04443f7a9.setContent(html_e130390bd4c5f918624cf5c0d4e48372);
+            
+        
+
+        circle_12d19d782435ad7a004e1e8e2cbbfde2.bindPopup(popup_fd917aad96143f867ec4aad04443f7a9)
+        ;
+
+        
+    
+    
+            tile_layer_11b91b8a31344d46b4c6e0e79454d004.addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+            var circle_7696cfaaad9d7c08537bf026f31671a9 = L.circle(
+                [-34.0, -58.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 165807.51451100834, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_d5439e4d00bc44c170ce81d450f6f9b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4bd772e086b35413de98357a171394e8 = $(`<div id="html_4bd772e086b35413de98357a171394e8" style="width: 100.0%; height: 100.0%;">Buenos Aires (10.0)</div>`)[0];
+                popup_d5439e4d00bc44c170ce81d450f6f9b5.setContent(html_4bd772e086b35413de98357a171394e8);
+            
+        
+
+        circle_7696cfaaad9d7c08537bf026f31671a9.bindPopup(popup_d5439e4d00bc44c170ce81d450f6f9b5)
+        ;
+
+        
+    
+    
+            var circle_4cf756f4d29dbfe0ac8e36e08db39bf4 = L.circle(
+                [49.0, 2.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 157454.16695772175, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_db8f402e14efcfa2907276b0c4ad574c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9cf525157533e294e5e4869ccda5dd7b = $(`<div id="html_9cf525157533e294e5e4869ccda5dd7b" style="width: 100.0%; height: 100.0%;">Paris (12.0)</div>`)[0];
+                popup_db8f402e14efcfa2907276b0c4ad574c.setContent(html_9cf525157533e294e5e4869ccda5dd7b);
+            
+        
+
+        circle_4cf756f4d29dbfe0ac8e36e08db39bf4.bindPopup(popup_db8f402e14efcfa2907276b0c4ad574c)
+        ;
+
+        
+    
+    
+            var circle_756f7d2956cc3eeb37a45fd10505797b = L.circle(
+                [-38.0, 145.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 630408.6028853776, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_392a908d9649bbad909f29ee02681096 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7a9328fb8e81ccc69530a0c27bc3236 = $(`<div id="html_e7a9328fb8e81ccc69530a0c27bc3236" style="width: 100.0%; height: 100.0%;">melbourne (40.0)</div>`)[0];
+                popup_392a908d9649bbad909f29ee02681096.setContent(html_e7a9328fb8e81ccc69530a0c27bc3236);
+            
+        
+
+        circle_756f7d2956cc3eeb37a45fd10505797b.bindPopup(popup_392a908d9649bbad909f29ee02681096)
+        ;
+
+        
+    
+    
+            var circle_00854c0d9be674b2a3470cc6922faa62 = L.circle(
+                [59.93, 30.32],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 701480.7466934847, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_819c574344a055b9a221d9a0424907da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_87e20abce87205cc415d39e33692b0e5 = $(`<div id="html_87e20abce87205cc415d39e33692b0e5" style="width: 100.0%; height: 100.0%;">St Petersbourg (70.0)</div>`)[0];
+                popup_819c574344a055b9a221d9a0424907da.setContent(html_87e20abce87205cc415d39e33692b0e5);
+            
+        
+
+        circle_00854c0d9be674b2a3470cc6922faa62.bindPopup(popup_819c574344a055b9a221d9a0424907da)
+        ;
+
+        
+    
+    
+            var circle_17a459c3d73f82227b2d9133b637aa95 = L.circle(
+                [5.33, -4.03],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 458011.0504215178, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_cabc2f28a975b0d7caab419f6dda2ed8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02edc18c4947b0edb986b6ffef07c5ac = $(`<div id="html_02edc18c4947b0edb986b6ffef07c5ac" style="width: 100.0%; height: 100.0%;">Abidjan (23.0)</div>`)[0];
+                popup_cabc2f28a975b0d7caab419f6dda2ed8.setContent(html_02edc18c4947b0edb986b6ffef07c5ac);
+            
+        
+
+        circle_17a459c3d73f82227b2d9133b637aa95.bindPopup(popup_cabc2f28a975b0d7caab419f6dda2ed8)
+        ;
+
+        
+    
+    
+            var circle_8b753d5f1834f74fd74bd63619230b7b = L.circle(
+                [45.52, -73.57],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 602567.815196503, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_2c24e25b00fac93f7b17abb90f3d04bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9bdecde889685820e610c5cf35cc1176 = $(`<div id="html_9bdecde889685820e610c5cf35cc1176" style="width: 100.0%; height: 100.0%;">Montreal (43.0)</div>`)[0];
+                popup_2c24e25b00fac93f7b17abb90f3d04bb.setContent(html_9bdecde889685820e610c5cf35cc1176);
+            
+        
+
+        circle_8b753d5f1834f74fd74bd63619230b7b.bindPopup(popup_2c24e25b00fac93f7b17abb90f3d04bb)
+        ;
+
+        
+    
+    
+            var circle_01fba6b0f538539e2271891052b6c431 = L.circle(
+                [-1.29, 36.82],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1999493.1075648419, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_09ece155880254b74664b527f9e1a0cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9609378540215beb65b2315923b95c92 = $(`<div id="html_9609378540215beb65b2315923b95c92" style="width: 100.0%; height: 100.0%;">Nairobi (100.0)</div>`)[0];
+                popup_09ece155880254b74664b527f9e1a0cc.setContent(html_9609378540215beb65b2315923b95c92);
+            
+        
+
+        circle_01fba6b0f538539e2271891052b6c431.bindPopup(popup_09ece155880254b74664b527f9e1a0cc)
+        ;
+
+        
+    
+    
+            var circle_de627f3118167e389201e4b03e600bbf = L.circle(
+                [-12.97, -38.5],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 838059.4351682664, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_fc66ba6321ce9d2d72c9e3b6e481c834 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a17693181a0ba3c973f248824901df05 = $(`<div id="html_a17693181a0ba3c973f248824901df05" style="width: 100.0%; height: 100.0%;">Salvador (43.0)</div>`)[0];
+                popup_fc66ba6321ce9d2d72c9e3b6e481c834.setContent(html_a17693181a0ba3c973f248824901df05);
+            
+        
+
+        circle_de627f3118167e389201e4b03e600bbf.bindPopup(popup_fc66ba6321ce9d2d72c9e3b6e481c834)
+        ;
+
+        
+    
+    
+            var circle_da7adeee0cf8f44734a337bee123c37d = L.circle(
+                [-34.0, -58.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 165807.51451100834, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_d09933f610ea8c79ce6ae1ca92362d08 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81624ef3399a8bf559d83124e212ac85 = $(`<div id="html_81624ef3399a8bf559d83124e212ac85" style="width: 100.0%; height: 100.0%;">Buenos Aires (10.0)</div>`)[0];
+                popup_d09933f610ea8c79ce6ae1ca92362d08.setContent(html_81624ef3399a8bf559d83124e212ac85);
+            
+        
+
+        circle_da7adeee0cf8f44734a337bee123c37d.bindPopup(popup_d09933f610ea8c79ce6ae1ca92362d08)
+        ;
+
+        
+    
+    
+            var circle_7866d2fe928432f755bd621734b5107c = L.circle(
+                [49.0, 2.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 157454.16695772175, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_c0f4ff66b5f4983acc0baf30575a84d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00085db910f46f8ffe613d0406e14fa2 = $(`<div id="html_00085db910f46f8ffe613d0406e14fa2" style="width: 100.0%; height: 100.0%;">Paris (12.0)</div>`)[0];
+                popup_c0f4ff66b5f4983acc0baf30575a84d3.setContent(html_00085db910f46f8ffe613d0406e14fa2);
+            
+        
+
+        circle_7866d2fe928432f755bd621734b5107c.bindPopup(popup_c0f4ff66b5f4983acc0baf30575a84d3)
+        ;
+
+        
+    
+    
+            var circle_b58d1e151533ee0068e13daba9cf4404 = L.circle(
+                [-38.0, 145.0],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 630408.6028853776, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_f9ffe2dbb4bec699447a5cdcc49e87dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_91d66ccff009e6a62e26d09a90ae7cea = $(`<div id="html_91d66ccff009e6a62e26d09a90ae7cea" style="width: 100.0%; height: 100.0%;">melbourne (40.0)</div>`)[0];
+                popup_f9ffe2dbb4bec699447a5cdcc49e87dc.setContent(html_91d66ccff009e6a62e26d09a90ae7cea);
+            
+        
+
+        circle_b58d1e151533ee0068e13daba9cf4404.bindPopup(popup_f9ffe2dbb4bec699447a5cdcc49e87dc)
+        ;
+
+        
+    
+    
+            var circle_00413f40d05f13d86871ac697a90339f = L.circle(
+                [59.93, 30.32],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 701480.7466934847, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_de48a3b59e3f1e01511aced0e4f6070d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_913f9f0f258a2ce2f8b8d0004ecf4204 = $(`<div id="html_913f9f0f258a2ce2f8b8d0004ecf4204" style="width: 100.0%; height: 100.0%;">St Petersbourg (70.0)</div>`)[0];
+                popup_de48a3b59e3f1e01511aced0e4f6070d.setContent(html_913f9f0f258a2ce2f8b8d0004ecf4204);
+            
+        
+
+        circle_00413f40d05f13d86871ac697a90339f.bindPopup(popup_de48a3b59e3f1e01511aced0e4f6070d)
+        ;
+
+        
+    
+    
+            var circle_0dd91aa3e09150be6d58362639e0c474 = L.circle(
+                [5.33, -4.03],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 458011.0504215178, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_0fcf6b1d94b04b6ab7c352774640ec41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0eec76d3292e7c4fc3a4bdcf8a76160f = $(`<div id="html_0eec76d3292e7c4fc3a4bdcf8a76160f" style="width: 100.0%; height: 100.0%;">Abidjan (23.0)</div>`)[0];
+                popup_0fcf6b1d94b04b6ab7c352774640ec41.setContent(html_0eec76d3292e7c4fc3a4bdcf8a76160f);
+            
+        
+
+        circle_0dd91aa3e09150be6d58362639e0c474.bindPopup(popup_0fcf6b1d94b04b6ab7c352774640ec41)
+        ;
+
+        
+    
+    
+            var circle_02bd939e4986931e06c103a918cd78fc = L.circle(
+                [45.52, -73.57],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 602567.815196503, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_b388c5f94039ae037ce75930c2392f29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1ea3433d4b1ed0861b7695cc2ae941f = $(`<div id="html_e1ea3433d4b1ed0861b7695cc2ae941f" style="width: 100.0%; height: 100.0%;">Montreal (43.0)</div>`)[0];
+                popup_b388c5f94039ae037ce75930c2392f29.setContent(html_e1ea3433d4b1ed0861b7695cc2ae941f);
+            
+        
+
+        circle_02bd939e4986931e06c103a918cd78fc.bindPopup(popup_b388c5f94039ae037ce75930c2392f29)
+        ;
+
+        
+    
+    
+            var circle_4d5b5d61bcc8f3ae4c6f50f2159c54f9 = L.circle(
+                [-1.29, 36.82],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 1999493.1075648419, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_25e4de9fffdbc9287db0e5c95d04e7f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f025435cd5228c6e93c7629954874e09 = $(`<div id="html_f025435cd5228c6e93c7629954874e09" style="width: 100.0%; height: 100.0%;">Nairobi (100.0)</div>`)[0];
+                popup_25e4de9fffdbc9287db0e5c95d04e7f1.setContent(html_f025435cd5228c6e93c7629954874e09);
+            
+        
+
+        circle_4d5b5d61bcc8f3ae4c6f50f2159c54f9.bindPopup(popup_25e4de9fffdbc9287db0e5c95d04e7f1)
+        ;
+
+        
+    
+    
+            var circle_92bf0c72531e3eb1665c61614f4a5dfb = L.circle(
+                [-12.97, -38.5],
+                {"bubblingMouseEvents": true, "color": "crimson", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "crimson", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 838059.4351682664, "stroke": true, "weight": 3}
+            ).addTo(map_11d43d02948f336b727ab3b8246b7002);
+        
+    
+        var popup_ac62aebc234015abb4c2580f8bbf0595 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0342519c253cb901bfa9e69ef034e93b = $(`<div id="html_0342519c253cb901bfa9e69ef034e93b" style="width: 100.0%; height: 100.0%;">Salvador (43.0)</div>`)[0];
+                popup_ac62aebc234015abb4c2580f8bbf0595.setContent(html_0342519c253cb901bfa9e69ef034e93b);
+            
+        
+
+        circle_92bf0c72531e3eb1665c61614f4a5dfb.bindPopup(popup_ac62aebc234015abb4c2580f8bbf0595)
+        ;
+
+        
+    
+</script>
+</html>
